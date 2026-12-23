@@ -1,14 +1,23 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "harmony-library",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "oh-story 完整 fork + audit/patchwork 吸收的网文写作技能包，16 个子 skill 覆盖长篇/短篇写作、扫榜、拆文、封面、发布、去味、审查、导入、部署、浏览器、机械巡检、可视化校补",
   "author": {
     "name": "Silen",
     "url": "https://github.com/Silent-GitHub01"
   },
   "license": "MIT",
-  "keywords": ["novel", "writing", "oh-story", "fork", "audit", "patchwork", "chinese", "web-novel"],
+  "keywords": [
+    "novel",
+    "writing",
+    "oh-story",
+    "fork",
+    "audit",
+    "patchwork",
+    "chinese",
+    "web-novel"
+  ],
   "extensions": {
     "ai.workbuddy": {
       "schemaVersion": "1.0.0",
